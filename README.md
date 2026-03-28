@@ -1,9 +1,11 @@
 # Aegis Skill - OpenClaw 智能优化插件
 
-[![Family Approval](https://img.shields.io/badge/家族验收-A%20(91.7%25-blue)]()
-[![Version](https://img.shields.io/badge/版本-v1.0.0-green)]()
-[![License](https://img.shields.io/badge/许可-MIT-yellow)]()
-[![npm](https://img.shields.io/npm/v/aegis-skill)](https://www.npmjs.com/package/aegis-skill)
+![npm version](https://badge.fury.io/js/aegis-skill.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.2-blue.svg)](https://www.typescriptlang.org/)
+[![Family Approval](https://img.shields.io/badge/家族验收-A%20(94.4%25-blue)](https://github.com/lawcontinue/aegis-skill/blob/main/FAMILY_REVIEW_WEEK3_OPENSOURCE.md)
+[![Coverage](https://img.shields.io/badge/覆盖率-100%25-brightgreen)](https://github.com/lawcontinue/aegis-skill#test-coverage)
+[![Maintained](https://img.shields.io/badge/维护中-是-success)](https://github.com/lawcontinue/aegis-skill/commits/main)
 
 > "优雅、不打扰、可选、人工在环"
 
