@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.js
+*.d.ts
+*.map
+!dist/index.js
+!dist/index.d.ts
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage/
+.nyc_output/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+aegis-config.json
+aegis-config.*.json
+cost-tracking/
+quality-tracking/
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Documentation drafts
+*_DRAFT.md
+*_DRAFT_*.md
+
+# Archive files
+archive/
+
+# Other projects
+agent-platform/

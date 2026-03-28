@@ -1,0 +1,110 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-03-28T05:37:43.926Z",
+  "calls": [
+    {
+      "model": "kimi-k2.5",
+      "inputTokens": 1000,
+      "outputTokens": 500,
+      "latency": 200,
+      "metadata": {
+        "task": "长文档分析"
+      },
+      "id": "cost_1774671606436_5aljb6obr",
+      "timestamp": 1774671606436,
+      "totalTokens": 1500,
+      "cost": 0.002
+    },
+    {
+      "model": "deepseek-coder",
+      "inputTokens": 500,
+      "outputTokens": 800,
+      "latency": 150,
+      "metadata": {
+        "task": "代码生成"
+      },
+      "id": "cost_1774671606436_h5r5fr4yx",
+      "timestamp": 1774671606436,
+      "totalTokens": 1300,
+      "cost": 0.00021
+    },
+    {
+      "model": "qwen-flash",
+      "inputTokens": 100,
+      "outputTokens": 50,
+      "latency": 80,
+      "metadata": {
+        "task": "快速问答"
+      },
+      "id": "cost_1774671606436_pf1jj0102",
+      "timestamp": 1774671606436,
+      "totalTokens": 150,
+      "cost": 0.0000020000000000000003
+    },
+    {
+      "model": "deepseek-reasoner",
+      "inputTokens": 2000,
+      "outputTokens": 1000,
+      "latency": 250,
+      "metadata": {
+        "task": "复杂推理"
+      },
+      "id": "cost_1774671606436_5qt6vq5sr",
+      "timestamp": 1774671606436,
+      "totalTokens": 3000,
+      "cost": 0.002
+    },
+    {
+      "model": "kimi-k2.5",
+      "inputTokens": 1000,
+      "outputTokens": 500,
+      "latency": 200,
+      "metadata": {
+        "task": "长文档分析"
+      },
+      "id": "cost_1774671602463_kz6gei3ts",
+      "timestamp": 1774671602463,
+      "totalTokens": 1500,
+      "cost": 0.002
+    },
+    {
+      "model": "deepseek-coder",
+      "inputTokens": 500,
+      "outputTokens": 800,
+      "latency": 150,
+      "metadata": {
+        "task": "代码生成"
+      },
+      "id": "cost_1774671602463_ybsylhaiq",
+      "timestamp": 1774671602463,
+      "totalTokens": 1300,
+      "cost": 0.00021
+    },
+    {
+      "model": "qwen-flash",
+      "inputTokens": 100,
+      "outputTokens": 50,
+      "latency": 80,
+      "metadata": {
+        "task": "快速问答"
+      },
+      "id": "cost_1774671602463_cu7t2x9w5",
+      "timestamp": 1774671602463,
+      "totalTokens": 150,
+      "cost": 0.0000020000000000000003
+    },
+    {
+      "model": "deepseek-reasoner",
+      "inputTokens": 2000,
+      "outputTokens": 1000,
+      "latency": 250,
+      "metadata": {
+        "task": "复杂推理"
+      },
+      "id": "cost_1774671602463_kdzjjfm1k",
+      "timestamp": 1774671602463,
+      "totalTokens": 3000,
+      "cost": 0.002
+    }
+  ]
+}

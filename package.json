@@ -1,0 +1,49 @@
+{
+  "name": "aegis-skill",
+  "version": "1.0.0",
+  "description": "Aegis - OpenClaw 智能优化插件（模型选择建议、Prompt 优化、成本统计）",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "bash test-crit-conditions.sh",
+    "suggest-model": "ts-node src/model-suggester.ts",
+    "optimize-prompt": "ts-node src/prompt-optimizer.ts",
+    "prepublishOnly": "npm run build && npm test",
+    "example:openclaw": "ts-node examples/openclaw-integration-example.ts"
+  },
+  "keywords": [
+    "aegis",
+    "optimization",
+    "model-routing",
+    "prompt-optimization",
+    "cost-tracking",
+    "openclaw",
+    "llm",
+    "ai-agents"
+  ],
+  "author": "忒弥斯 (T-Mind) 🔮",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepsearch/aegis-skill"
+  },
+  "homepage": "https://github.com/deepsearch/aegis-skill#readme",
+  "bugs": {
+    "url": "https://github.com/deepsearch/aegis-skill/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "openai": "^4.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "SKILL.md",
+    "LICENSE"
+  ]
+}
