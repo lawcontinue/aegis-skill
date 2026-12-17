@@ -335,7 +335,7 @@ async function runFamilyReview() {
   }
 
   // 保存结果
-  const resultPath = '/Users/deepsearch/.openclaw/workspace/skills/aegis/FAMILY_REVIEW_WEEK2_RESULT.md';
+  const resultPath = 'FAMILY_REVIEW_WEEK2_RESULT.md';
   const resultContent = generateResultMarkdown(result);
   await fs.writeFile(resultPath, resultContent, 'utf-8');
 

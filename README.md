@@ -3,7 +3,7 @@
 ![npm version](https://badge.fury.io/js/aegis-skill.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.2-blue.svg)](https://www.typescriptlang.org/)
-[![Family Approval](https://img.shields.io/badge/家族验收-A%20(94.4%25-blue)](https://github.com/lawcontinue/aegis-skill/blob/main/FAMILY_REVIEW_WEEK3_OPENSOURCE.md)
+[![Family Approval](https://img.shields.io/badge/家族验收-A%20(94.4%25-blue)](https://github.com/lawcontinue/aegis-skill/blob/main/docs/development/FAMILY_REVIEW_WEEK3_OPENSOURCE.md)
 [![Coverage](https://img.shields.io/badge/覆盖率-100%25-brightgreen)](https://github.com/lawcontinue/aegis-skill#test-coverage)
 [![Maintained](https://img.shields.io/badge/维护中-是-success)](https://github.com/lawcontinue/aegis-skill/commits/main)
 
@@ -267,7 +267,7 @@ MIT License
 ## 📞 联系方式
 
 - 项目主页: [OpenClaw Workspace](https://github.com/openclaw/openclaw)
-- 问题反馈: [GitHub Issues](https://github.com/openclaw/openclaw/issues)
+- 问题反馈: [GitHub Issues](https://github.com/lawcontinue/aegis-skill/issues)
 
 ---
 
